@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Charan
 
-<!--
-**Charan-Kotra/Charan-Kotra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MS Computer Science student at **Stony Brook University** (May 2028). I build backend, LLM and distributed systems, and I measure them: every design choice in my projects comes with the experiment behind it.
 
-Here are some ideas to get you started:
+Looking for **Summer 2027 software engineering internships** (backend, AI engineering, distributed systems).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+
+| Project | What it is | Result |
+|---|---|---|
+| [**llm-gateway**](https://github.com/Charan-Kotra/llm-gateway) | OpenAI-compatible gateway over Gemini, Bedrock and Ollama with retries, fallback, circuit breakers and Redis-shared rate limits | 100% success while a provider failed 30% of calls; 784 req/s, 1.8 ms p50 overhead |
+| [**raftline**](https://github.com/Charan-Kotra/raftline) | Raft consensus and a replicated key-value store in Go, standard library only | 252 ms median failover; 27 fault-injection tests |
+| [**bridgeops**](https://github.com/Charan-Kotra/bridgeops) | LLM-assisted pipeline that migrates messy customer data into HubSpot, rules first and an LLM only when unsure | 95.0% automated decisions at 97.4% precision on held-out data |
+| [**RAGFORGE**](https://github.com/Charan-Kotra/RAGFORGE) | Local RAG service with hybrid search, reranking and an evaluation harness | Hit@1 0.82 → 0.93; 35/35 valid citations |
+| [**ai-interview-coach**](https://github.com/Charan-Kotra/ai-interview-coach) | Mock interviews graded against a rubric, with evidence quotes checked against the answer | FastAPI, LangGraph, Next.js, Terraform for AWS |
+
+### Tools I work with
+
+Python · Go · SQL · TypeScript · FastAPI · PostgreSQL · Redis · Docker · AWS · Terraform · LangGraph · RAG · pytest · Playwright · GitHub Actions
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/charan-kotra) · charankotra348@gmail.com
