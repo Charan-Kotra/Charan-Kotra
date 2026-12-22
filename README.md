@@ -12,8 +12,7 @@ Looking for **Summer 2027 software engineering internships** (backend, AI engine
 | [**bridgeops**](https://github.com/Charan-Kotra/bridgeops) | LLM-assisted pipeline that migrates messy customer data into HubSpot, rules first and an LLM only when unsure | 95.0% automated decisions at 97.4% precision on held-out data |
 | [**RAGFORGE**](https://github.com/Charan-Kotra/RAGFORGE) | Local RAG service with hybrid search, reranking and an evaluation harness | Hit@1 0.82 → 0.93 with hybrid search; 19 of 28 answers complete with a 3B local model |
 | [**ai-interview-coach**](https://github.com/Charan-Kotra/ai-interview-coach) | Mock interviews graded against a rubric, with evidence quotes checked against the answer | Same score on repeat grading 88.9% of the time; agreement with human graders not measured yet |
-
-**In progress:** [raftline](https://github.com/Charan-Kotra/raftline), Raft consensus in Go. The simulated network and test suite are done; the consensus code is next.
+| [**raftline**](https://github.com/Charan-Kotra/raftline) | Raft consensus and a replicated key-value store in Go, standard library only, on a simulated network | 305 ms median failover with 5 servers; full test suite passed 100 of 100 runs |
 
 **Open source:** [BerriAI/litellm#48583](https://github.com/BerriAI/litellm/pull/48583), a fix for lost token and request counts under concurrency (open, awaiting review).
 
